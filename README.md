@@ -11,10 +11,12 @@ CrossOver.app, which blocks injected libraries.
 
 ## Install
 
-1. Download `wine-audioswitch.dylib` and `wine-audioswitch.conf` from the
-   [latest release](https://github.com/cytsai1008/wine-audioswitch/releases/latest).
-2. In NotProton, click **Open Plugins Folder**, and copy both files into it. Put them
-   directly in the folder, not in a subfolder.
+1. Download the zip from the
+   [latest release](https://github.com/cytsai1008/wine-audioswitch/releases/latest) and
+   unzip it.
+2. In NotProton, click **Open Plugins Folder**, and copy `wine-audioswitch.dylib` and
+   `wine-audioswitch.conf` into it. Put the two files directly in the folder, not in a
+   subfolder.
 3. In Steam, right-click the game, choose **Properties**, go to **Compatibility**, and
    turn on **Follow the macOS output device** under **Developer**. It is off by
    default, for each game.
