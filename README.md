@@ -15,8 +15,9 @@ CrossOver.app, which blocks injected libraries.
    [latest release](https://github.com/cytsai1008/wine-audioswitch/releases/latest).
 2. In NotProton, click **Open Plugins Folder**, and copy both files into it. Put them
    directly in the folder, not in a subfolder.
-3. Open the game's settings in NotProton, go to **Compatibility**, and turn on
-   **Follow the macOS output device**. It is off by default, for each game.
+3. In Steam, right-click the game, choose **Properties**, go to **Compatibility**, and
+   turn on **Follow the macOS output device** under **Developer**. It is off by
+   default, for each game.
 
 The switch is stored in the game's Steam launch options, as the dylib's path:
 
@@ -83,7 +84,7 @@ requires = ~/Documents/GitHub/wine-audioswitch/wine-audioswitch.dylib
 - Spaces are fine; do not add quotes. A path with `:` is refused.
 - You can list up to four `requires` lines. NotProton uses the first file that exists.
 
-After you change `requires`, turn the switch off and on again in each game's settings.
+After you change `requires`, turn the switch off and on again in each game's Steam properties.
 The switch saves the old path in `NOTPROTON_PLUGIN_LIBS`, and the plugin stays off
 until the saved path matches.
 
