@@ -1,0 +1,5 @@
+/wine-audioswitch.dylib
+/test/run
+/test/winecoreaudio.so
+/.claude/
+.DS_Store
